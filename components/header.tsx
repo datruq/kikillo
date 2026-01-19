@@ -17,7 +17,7 @@ export function Header() {
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
         <a href="/" className="text-xl font-medium text-foreground tracking-tight">
-          Apex<span className="text-primary">.</span>
+          Kikillo<span className="text-primary">.</span>
         </a>
 
         {/* Desktop Navigation */}
@@ -31,12 +31,6 @@ export function Header() {
               {link.label}
             </a>
           ))}
-          <Button 
-            size="sm" 
-            className="bg-primary text-primary-foreground hover:bg-primary/90"
-          >
-            Get Started
-          </Button>
         </nav>
 
         {/* Mobile Menu Button */}
@@ -64,11 +58,6 @@ export function Header() {
                 {link.label}
               </a>
             ))}
-            <Button 
-              className="bg-primary text-primary-foreground hover:bg-primary/90 mt-2"
-            >
-              Get Started
-            </Button>
           </nav>
         </div>
       )}

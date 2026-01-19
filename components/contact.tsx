@@ -3,7 +3,7 @@
 import React from "react"
 
 import { useState } from "react"
-import { Send, Mail, MapPin, Phone } from "lucide-react"
+import { Send, X, MapPin } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
@@ -38,20 +38,11 @@ export function Contact() {
             <div className="space-y-6">
               <div className="flex items-center gap-4">
                 <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center">
-                  <Mail className="w-5 h-5 text-primary" />
+                  <X className="w-5 h-5 text-primary" />
                 </div>
                 <div>
-                  <p className="text-sm text-muted-foreground">Email</p>
-                  <p className="text-foreground">hello@apexconsulting.com</p>
-                </div>
-              </div>
-              <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center">
-                  <Phone className="w-5 h-5 text-primary" />
-                </div>
-                <div>
-                  <p className="text-sm text-muted-foreground">Phone</p>
-                  <p className="text-foreground">+1 (555) 123-4567</p>
+                  <p className="text-sm text-muted-foreground">X</p>
+                  <p className="text-foreground">@datruq</p>
                 </div>
               </div>
               <div className="flex items-center gap-4">
@@ -60,7 +51,7 @@ export function Contact() {
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground">Office</p>
-                  <p className="text-foreground">350 Fifth Avenue, New York, NY 10118</p>
+                  <p className="text-foreground">30 N Gould St; Sheridan, WY 82801</p>
                 </div>
               </div>
             </div>

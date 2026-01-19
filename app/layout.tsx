@@ -8,7 +8,7 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Apex Consulting | Strategic Business Solutions',
+  title: 'Kikillo Consulting | Strategic Business Solutions',
   description: 'Transform your business with expert consulting services. Strategy, operations, and digital transformation solutions tailored to your success.',
   generator: 'v0.app',
   icons: {

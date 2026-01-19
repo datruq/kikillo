@@ -1,4 +1,4 @@
-import { Linkedin, Twitter } from "lucide-react"
+import { Linkedin, X } from "lucide-react"
 
 export function Footer() {
   return (
@@ -7,7 +7,7 @@ export function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="flex items-center gap-8">
             <a href="/" className="text-xl font-medium text-background tracking-tight">
-              Apex<span className="text-primary">.</span>
+              Kikillo<span className="text-primary">.</span>
             </a>
             <nav className="hidden md:flex items-center gap-6">
               <a href="#services" className="text-sm text-background/70 hover:text-background transition-colors">
@@ -24,25 +24,18 @@ export function Footer() {
 
           <div className="flex items-center gap-4">
             <a
-              href="#"
+              href="https://x.com/datruq"
               className="w-10 h-10 rounded-full border border-background/20 flex items-center justify-center text-background/70 hover:text-background hover:border-background/50 transition-colors"
-              aria-label="LinkedIn"
+              aria-label="X"
             >
-              <Linkedin className="w-4 h-4" />
-            </a>
-            <a
-              href="#"
-              className="w-10 h-10 rounded-full border border-background/20 flex items-center justify-center text-background/70 hover:text-background hover:border-background/50 transition-colors"
-              aria-label="Twitter"
-            >
-              <Twitter className="w-4 h-4" />
+              <X className="w-4 h-4" />
             </a>
           </div>
         </div>
 
         <div className="mt-10 pt-8 border-t border-background/10 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-sm text-background/50">
-            &copy; {new Date().getFullYear()} Apex Consulting. All rights reserved.
+            &copy; {new Date().getFullYear()} Kikillo Consulting. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
             <a href="#" className="text-sm text-background/50 hover:text-background/70 transition-colors">

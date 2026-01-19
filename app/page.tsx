@@ -10,7 +10,6 @@ export default function HomePage() {
     <main>
       <Header />
       <Hero />
-      <Services />
       <Portfolio />
       <Contact />
       <Footer />
