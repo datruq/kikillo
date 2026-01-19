@@ -37,14 +37,14 @@ export function Portfolio() {
           {projects.map((project, index) => (
             <div
               key={index}
-              className="group relative overflow-hidden rounded-lg border border-border bg-background cursor-pointer transition-all duration-300 hover:border-primary"
+              className="group relative overflow-hidden rounded-lg border border-border bg-secondary cursor-pointer transition-all duration-300 hover:border-primary"
               onClick={() => window.open(project.url, '_blank', 'noopener,noreferrer')}
             >
-              <div className="aspect-[3/2] overflow-hidden">
+              <div className="aspect-[3/2] overflow-hidden bg-secondary">
                 <img
                   src={project.image || "/placeholder.svg"}
                   alt={project.title}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  className="w-full h-full object-contain transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
               <div className="p-6">
