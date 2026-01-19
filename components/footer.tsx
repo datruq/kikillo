@@ -10,9 +10,6 @@ export function Footer() {
               Kikillo<span className="text-primary">.</span>
             </a>
             <nav className="hidden md:flex items-center gap-6">
-              <a href="#services" className="text-sm text-background/70 hover:text-background transition-colors">
-                Services
-              </a>
               <a href="#portfolio" className="text-sm text-background/70 hover:text-background transition-colors">
                 Portfolio
               </a>
