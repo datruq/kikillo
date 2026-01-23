@@ -6,15 +6,15 @@
 :root {
   --background: #F5F5DC;
   --foreground: #000000;
-  --card: #f5ebd8;
+  --card: #b6ab97;
   --card-foreground: #000000;
   --popover: #F5F5DC;
   --popover-foreground: #000000;
   --primary: #556b2f;
   --primary-foreground: #F5F5DC;
-  --secondary: #f5ebd8;
+  --secondary: #b6ab97;
   --secondary-foreground: #000000;
-  --muted: #f5ebd8;
+  --muted: #b6ab97;
   --muted-foreground: #4b3621;
   --accent: #556b2f;
   --accent-foreground: #F5F5DC;
@@ -24,7 +24,7 @@
   --input: #F5F5DC;
   --ring: #556b2f;
   --chart-1: #556b2f;
-  --chart-2: #f5ebd8;
+  --chart-2: #b6ab97;
   --chart-3: #4b3621;
   --chart-4: #F5F5DC;
   --chart-5: #000000;
@@ -33,7 +33,7 @@
   --sidebar-foreground: #000000;
   --sidebar-primary: #556b2f;
   --sidebar-primary-foreground: #F5F5DC;
-  --sidebar-accent: #f5ebd8;
+  --sidebar-accent: #b6ab97;
   --sidebar-accent-foreground: #000000;
   --sidebar-border: #4b3621;
   --sidebar-ring: #556b2f;
