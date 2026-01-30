@@ -21,7 +21,9 @@ export const metadata: Metadata = {
   description: 'Transform your business with expert consulting services. Strategy, operations, and digital transformation solutions tailored to your success.',
   generator: 'v0.app',
   icons: {
-    icon: '/kikillo.png',
+    icon: [
+      { url: '/kikillo.png', type: 'image/png', sizes: 'any' },
+    ],
     apple: '/kikillo.png',
   },
 }
