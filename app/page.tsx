@@ -7,9 +7,10 @@ import { Footer } from "@/components/footer"
 
 export default function HomePage() {
   return (
-    <main>
+    <main className="relative noise">
       <Header />
       <Hero />
+      <Services />
       <Portfolio />
       <Contact />
       <Footer />
